@@ -65,7 +65,7 @@ textPrint.print()
 
 // Завдання 3
 
-
+/*
 class News{
     title;
     text;
@@ -182,3 +182,4 @@ newsArr.printNews()
 document.write(`<h1 style="color: red; font-size: 50px"> - Find news by tag(#технології)</h1>`)
 let newsArrFindTag = newsArr.searchByTag("#технології")
 newsArrFindTag.forEach((news) => news.print())
+*/

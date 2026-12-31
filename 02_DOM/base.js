@@ -27,7 +27,6 @@ addAppleBTN.onclick = () => {
         </div>`
 }
 addEggBTN.onclick = () => {
-    console.log("button clicked from JS");
     CardDiv.innerHTML += `
         <div class="col">
         <div class="card h-100 text-center">

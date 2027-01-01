@@ -1,4 +1,4 @@
-const usersList = document.getElementById('users');          // В цьому завданні трохи ШІ допомагав
+const usersList = document.getElementById('users');          // Тут трохи ШІ допомагав
 const todosList = document.getElementById('todos');
 const todosTitle = document.getElementById('todos-title');
 
